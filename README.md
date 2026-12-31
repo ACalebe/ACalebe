@@ -31,9 +31,9 @@ Depois vieram os sites em WordPress, e com eles a vontade de construir coisas qu
 
 Em seguida chegou o JavaScript, e as páginas começaram a reagir. A partir daí foi explorar: testar, quebrar, consertar e aprender um pouco mais a cada projeto.
 
-Com a chegada dos LLMs e das ferramentas que deixam o código do dia a dia mais leve, a curiosidade virou método. Fui atrás da mecânica inteira do desenvolvimento: Git, React, TypeScript, Python, Swift e Rust.
+Com a chegada dos LLMs e das ferramentas que deixam o código do dia a dia mais leve, a curiosidade virou método. Fui atrás da mecânica inteira do desenvolvimento: Git, React, TypeScript, Python, Swift, Rust e, mais recentemente, C++.
 
-Depois vieram os bastidores: APIs em FastAPI, bancos em Postgres, filas com Redis e Celery, tudo empacotado em Docker e no ar na Vercel, no Google Cloud e na Cloudflare. No caminho, apps de Mac em SwiftUI, apps de desktop com Tauri, vídeos feitos por código com Remotion e Blender, e agentes de IA com Claude, Gemini e MCP.
+Depois vieram os bastidores: APIs em FastAPI, bancos em Postgres, filas com Redis e Celery, tudo empacotado em Docker e no ar na Vercel, no Google Cloud e na Cloudflare. No caminho, apps de Mac em SwiftUI, apps de desktop com Tauri, vídeos feitos por código com Remotion, Blender e C++, e agentes de IA com Claude, Gemini e MCP.
 
 Hoje é uma galáxia inteira, e ela não para de crescer.
 
